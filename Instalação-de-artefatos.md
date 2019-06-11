@@ -4,8 +4,8 @@ MongoDB
 	2. Criar um banco chamado test.
 	3. Importar o arquivo "collection.json"
 	4. Ao termino da importação deve obter o cenario abaixo: Banco "test", collection "mycollection"
-![.](https://imgur.com/8DJbDQN)
-![.](https://imgur.com/c2IAsvr)
+![](https//i.imgur.com/8DJbDQN.png)
+![.](https//i.imgur.com/c2IAsvr.png)
 
 FileUpload
 
