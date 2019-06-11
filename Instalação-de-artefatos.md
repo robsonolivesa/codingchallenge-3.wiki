@@ -4,8 +4,8 @@ MongoDB
 	2. Criar um banco chamado test.
 	3. Importar o arquivo "collection.json"
 	4. Ao termino da importação deve obter o cenario abaixo: Banco "test", collection "mycollection"
-![](https://imgur.com/8DJbDQN)
-![](https://imgur.com/c2IAsvr)
+![.](https://imgur.com/8DJbDQN)
+![.](https://imgur.com/c2IAsvr)
 
 FileUpload
 
@@ -15,7 +15,7 @@ Backend para upload / download de imagens. Feito com node e mongoDB.
 	2. Instalar as dependencias com o comando "npm i"
 	3. Executar o comando "node server"
 	4. O resultado esperado é conforme a imagem abaixo:
-![](https://imgur.com/YFrX3LH)
+![.](https://imgur.com/YFrX3LH)
 
 Testimonial Server
 
@@ -25,4 +25,4 @@ Backend principal da aplicação.
 	2. Instalar as dependencias com o comando "npm i"
 	3. Executar o comando "node index"
 	4. O resultado esperado é conforme a imagem abaixo:
-![](https://imgur.com/2P5TGnf)	
+![.](https://imgur.com/2P5TGnf)	
